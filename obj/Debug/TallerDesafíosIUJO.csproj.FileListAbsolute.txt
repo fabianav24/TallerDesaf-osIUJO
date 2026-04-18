@@ -1,0 +1,5 @@
+C:\Users\Usuario\Documents\SharpDevelop Projects\TallerDesafíosIUJO\TallerDesafíosIUJO\bin\Debug\TallerDesafíosIUJO.exe
+C:\Users\Usuario\Documents\SharpDevelop Projects\TallerDesafíosIUJO\TallerDesafíosIUJO\bin\Debug\TallerDesafíosIUJO.pdb
+C:\Users\Usuario\Documents\SharpDevelop Projects\TallerDesafíosIUJO\TallerDesafíosIUJO\obj\Debug\TallerDesafíosIUJO.csprojResolveAssemblyReference.cache
+C:\Users\Usuario\Documents\SharpDevelop Projects\TallerDesafíosIUJO\TallerDesafíosIUJO\obj\Debug\TallerDesafíosIUJO.exe
+C:\Users\Usuario\Documents\SharpDevelop Projects\TallerDesafíosIUJO\TallerDesafíosIUJO\obj\Debug\TallerDesafíosIUJO.pdb
